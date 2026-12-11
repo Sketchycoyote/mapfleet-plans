@@ -1,0 +1,123 @@
+mapfleet 1
+name HSdOUSLa4AAFAdG_litematics
+size 128
+grid 10 7
+tiles 70
+height 0
+item 1 minecraft:obsidian 0
+item 2 minecraft:lapis_block 0
+item 3 minecraft:concrete 11
+item 4 minecraft:concrete 9
+item 5 minecraft:stained_hardened_clay 11
+item 6 minecraft:concrete 7
+item 7 minecraft:concrete 3
+item 8 minecraft:concrete 15
+item 9 minecraft:diamond_block 0
+item 10 minecraft:concrete 0
+item 11 minecraft:concrete 10
+item 12 minecraft:stained_hardened_clay 3
+item 13 minecraft:packed_ice 0
+item 14 minecraft:concrete 2
+item 15 minecraft:clay 0
+item 16 minecraft:web 0
+item 17 minecraft:concrete 8
+item 18 minecraft:stone 3
+item 19 minecraft:stained_hardened_clay 9
+item 20 minecraft:cobblestone 0
+item 21 minecraft:stained_hardened_clay 7
+item 22 minecraft:stained_hardened_clay 10
+item 23 minecraft:concrete 6
+item 24 minecraft:stained_hardened_clay 0
+item 25 minecraft:stained_hardened_clay 2
+item 26 minecraft:iron_block 0
+item 27 minecraft:stained_hardened_clay 6
+item 28 minecraft:end_stone 0
+item 29 minecraft:concrete 1
+item 30 minecraft:redstone_block 0
+item 31 minecraft:stained_hardened_clay 8
+item 32 minecraft:dirt 0
+item 33 minecraft:grass 0
+item 34 minecraft:stained_hardened_clay 5
+item 35 minecraft:light_weighted_pressure_plate 0
+item 36 minecraft:stained_hardened_clay 1
+item 37 minecraft:stained_hardened_clay 13
+item 38 minecraft:planks 1
+item 39 minecraft:concrete 4
+item 40 minecraft:planks 0
+item 41 minecraft:concrete 12
+item 42 minecraft:stained_hardened_clay 12
+item 43 minecraft:stained_hardened_clay 14
+item 44 minecraft:concrete 14
+item 45 minecraft:netherrack 0
+item 46 minecraft:stained_hardened_clay 15
+item 47 minecraft:leaves 0
+tile 1 1 1 258 16512 16512
+tile 2 1 2 181 11304 11304
+tile 3 1 3 230 14661 14661
+tile 4 1 4 183 11382 11382
+tile 5 1 5 171 10721 10721
+tile 6 1 6 184 10851 10851
+tile 7 1 7 158 9916 9916
+tile 8 2 1 205 13094 13094
+tile 9 2 2 200 11074 11074
+tile 10 2 3 260 13833 13833
+tile 11 2 4 251 14346 14346
+tile 12 2 5 287 13893 13893
+tile 13 2 6 309 14582 14582
+tile 14 2 7 211 13320 13320
+tile 15 3 1 181 11536 11536
+tile 16 3 2 299 15132 15132
+tile 17 3 3 298 14101 14101
+tile 18 3 4 231 12231 12231
+tile 19 3 5 339 13007 13007
+tile 20 3 6 270 13574 13574
+tile 21 3 7 199 12352 12352
+tile 22 4 1 204 12729 12729
+tile 23 4 2 316 15117 15117
+tile 24 4 3 253 13218 13218
+tile 25 4 4 207 12308 12308
+tile 26 4 5 244 11900 11900
+tile 27 4 6 225 12525 12525
+tile 28 4 7 196 11875 11875
+tile 29 5 1 220 13895 13895
+tile 30 5 2 237 13508 13508
+tile 31 5 3 203 12215 12215
+tile 32 5 4 366 14435 14435
+tile 33 5 5 371 14053 14053
+tile 34 5 6 202 12695 12695
+tile 35 5 7 214 10171 10171
+tile 36 6 1 253 15817 15817
+tile 37 6 2 251 15425 15425
+tile 38 6 3 188 11952 11952
+tile 39 6 4 209 12651 12651
+tile 40 6 5 226 12444 12444
+tile 41 6 6 217 11285 11285
+tile 42 6 7 274 9594 9594
+tile 43 7 1 213 13501 13501
+tile 44 7 2 204 13000 13000
+tile 45 7 3 212 13482 13482
+tile 46 7 4 212 12941 12941
+tile 47 7 5 239 12681 12681
+tile 48 7 6 234 11466 11466
+tile 49 7 7 182 10142 10142
+tile 50 8 1 207 13246 13246
+tile 51 8 2 198 12591 12591
+tile 52 8 3 209 13290 13290
+tile 53 8 4 315 15612 15612
+tile 54 8 5 398 14249 14249
+tile 55 8 6 221 13771 13771
+tile 56 8 7 174 10733 10733
+tile 57 9 1 191 12105 12105
+tile 58 9 2 188 11995 11995
+tile 59 9 3 171 10931 10931
+tile 60 9 4 236 14925 14925
+tile 61 9 5 255 14497 14497
+tile 62 9 6 180 11035 11035
+tile 63 9 7 171 10363 10363
+tile 64 10 1 182 11415 11415
+tile 65 10 2 178 11201 11201
+tile 66 10 3 169 10172 10172
+tile 67 10 4 165 9234 9234
+tile 68 10 5 228 7853 7853
+tile 69 10 6 240 6912 6912
+tile 70 10 7 229 6772 6772
